@@ -2,18 +2,19 @@
 
 | Lessons | - |
 | --- | --- |
-| 00 Installing IDE| 12 Analog Joystick Module |
-| 01 Add Libraries and Open Serial Monitor | 13 IR Receiver Module |
-| 02 Blink | 14 LCD Display |
-| 03 LED | 15 Thermometer |
-| 04 RGB LED | 16 Eight LED with 74HC595 |
-| 05 Digital Inputs | 17 The Serial Monitor |
-| 06 Making Sounds | 18 Photocell | 
-| 07 Passive Buzzer | 19 74HC595 And Segment Display | 
-| 08 Ball Switch | 20 Four Digital Seven Segment Display |
-| 09 Servo | 21 DC Motors |
-| 10 Ultrasonic Sensor Module | 22 Relay |
-| 11 DHT11 Temperature and Humidity Sensor | 23 Stepper Motor |
+| 00 Installing IDE | 13 IR Receiver Module |
+| 01 Add Libraries and Open Serial Monitor | 14 LCD Display |
+| 02 Blink | 15 Thermometer |
+| 03 LED | 16 Eight LED with 74HC595 |
+| 04 RGB LED | 17 The Serial Monitor |
+| 05 Digital Inputs | 18 Photocell |
+| 06 Making Sounds | 19 74HC595 And Segment Display |
+| 07 Passive Buzzer | 20 Four Digital Seven Segment Display |
+| 08 Ball Switch | 21 DC Motors |
+| 09 Servo | 22 Relay |
+| 10 Ultrasonic Sensor Module | 23 Stepper Motor |
+| 11 DHT11 Temperature and Humidity Sensor | 24 Controlling Motor with Remote |
+| 12 Analog Joystick Module | |
 
 | Inventory | - |
 | --- | --- |

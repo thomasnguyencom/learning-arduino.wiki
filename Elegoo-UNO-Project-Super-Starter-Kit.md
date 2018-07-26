@@ -1,5 +1,3 @@
-# UNO Project Super Starter Kit
-
 | Lessons | - |
 | --- | --- |
 | 00 Installing IDE | 13 IR Receiver Module |

@@ -1,4 +1,4 @@
-# Elegoo 37-in-1 Sensor Module Kit 
+# 37-in-1 Sensor Module Kit 
 
 | Lessons | - |
 | --- | --- |

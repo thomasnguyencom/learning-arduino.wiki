@@ -1,18 +1,29 @@
-| Lessons | - |
-| --- | --- |
-| 00 Installing IDE | 13 IR Receiver Module |
-| 01 Add Libraries and Open Serial Monitor | 14 LCD Display |
-| 02 Blink | 15 Thermometer |
-| 03 LED | 16 Eight LED with 74HC595 |
-| 04 RGB LED | 17 The Serial Monitor |
-| 05 Digital Inputs | 18 Photocell |
-| 06 Making Sounds | 19 74HC595 And Segment Display |
-| 07 Passive Buzzer | 20 Four Digital Seven Segment Display |
-| 08 Ball Switch | 21 DC Motors |
-| 09 Servo | 22 Relay |
-| 10 Ultrasonic Sensor Module | 23 Stepper Motor |
-| 11 DHT11 Temperature and Humidity Sensor | 24 Controlling Motor with Remote |
-| 12 Analog Joystick Module | |
+# Lessons
+* 00 Installing IDE
+* 01 Add Libraries and Open Serial Monitor
+* 02 Blink
+* [03 LED](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-03-schematic.png)
+* [04 RGB LED](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-04-schematic.png)
+* [05 Digital Inputs](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-05-schematic.png)
+* [06 Making Sounds](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-06-schematic.png)
+* [07 Passive Buzzer](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-07-schematic.png)
+* [08 Ball Switch](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-08-schematic.png)
+* [09 Servo](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-09-schematic.png)
+* [10 Ultrasonic Sensor Module](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-10-schematic.png)
+* [11 DHT11 Temperature and Humidity Sensor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-11-schematic.png)
+* [12 Analog Joystick Module](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-12-schematic.png)
+* [13 IR Receiver Module](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-13-schematic.png)
+* [14 LCD Display](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-14-schematic.png)
+* [15 Thermometer](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-15-schematic.png)
+* [16 Eight LED with 74HC595](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-16-schematic.png)
+* [17 The Serial Monitor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-17-schematic.png)
+* [18 Photocell](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-18-schematic.png)
+* [19 74HC595 And Segment Display](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-19-schematic.png)
+* [20 Four Digital Seven Segment Display](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-20-schematic.png)
+* [21 DC Motors](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-21-schematic.png)
+* [22 Relay](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-22-schematic.png)
+* [23 Stepper Motor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-23-schematic.png)
+* [24 Controlling Motor with Remote](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-24-schematic.png)
 
 | Inventory | - |
 | --- | --- |

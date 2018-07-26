@@ -1,19 +1,32 @@
-| Lessons | - |
-| --- | --- |
-| 00 Installing IDE | 14 Reed Switch and Mini Reed Switch |
-| 01 Add Libraries | 15 Digital Temperature |
-| 02 Temp and Humidity | 16 Linear Hall and Analog Hall |
-| 03 DS18B20 Digital Temperature Sensor | 17 Flame Sensor |
-| 04 Button Switch | 18 Mental Touch |
-| 05 Four Types of Vibration Switches | 19 Seven Color Flash LED |
-| 06 IR Receiver and IR Emission | 20 Magic Light Cup |
-| 07 Active and Passive Buzzer | 21 Joystick |
-| 08 Laser | 22 Tracking |
-| 09 SMD RGB and RGB | 23 Infrared 38khz Obstacle Avoidance |
-| 10 Photo-interrupter | 24 Rotary Encoders |
-| 11 Dual-Color Common-Cathode LED | 25 One Channel Relay |
-| 12 Photoresistor | 26 Heartbeat |
-| 13 Big nd Small Sound Sensor | |
+Lessons
+
+* 00 Installing IDE
+* 01 Add Libraries
+* 02 Temp and Humidity
+* [03 DS18B20 Digital Temperature Sensor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-03-schematic.png)
+* [04 Button Switch](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-04-schematic.png)
+* [05 Four Types of Vibration Switches](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-05-schematic.png)
+* [06 IR Receiver and IR Emission](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-06-schematic.png)
+* [07 Active and Passive Buzzer](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-07-schematic.png)
+* [08 Laser](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-08-schematic.png)
+* [09 SMD RGB and](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-09-schematic.png) RGB
+* [10 Photo-interrupter](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-10-schematic.png)
+* [11 Dual-Color Common-Cathode LED](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-11-schematic.png)
+* [12 Photoresistor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-12-schematic.png)
+* [13 Big and Small Sound Sensor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-13-schematic.png)
+* [14 Reed Switch and Mini Reed Switch](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-14-schematic.png)
+* [15 Digital Temperature](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-15-schematic.png)
+* [16 Linear Hall and Analog Hall](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-16-schematic.png)
+* [17 Flame Sensor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-17-schematic.png)
+* [18 Mental Touch](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-18-schematic.png)
+* [19 Seven Color Flash LED](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-19-schematic.png)
+* [20 Magic Light Cup](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-20-schematic.png)
+* [21 Joystick](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-21-schematic.png)
+* [22 Tracking](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-22-schematic.png)
+* [23 Infrared 38khz Obstacle Avoidance](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-23-schematic.png)
+* [24 Rotary Encoders](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-24-schematic.png)
+* [25 One Channel Relay](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-25-schematic.png)
+* [26 Heartbeat](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-26-schematic.png)
 
 | Inventory | - |
 | --- | --- |

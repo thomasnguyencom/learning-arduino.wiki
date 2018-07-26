@@ -9,7 +9,7 @@ Lessons
 * [06 IR Receiver and IR Emission](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-06-schematic.png)
 * [07 Active and Passive Buzzer](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-07-schematic.png)
 * [08 Laser](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-08-schematic.png)
-* [09 SMD RGB and](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-09-schematic.png) RGB
+* [09 SMD RGB and RGB](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-09-schematic.png)
 * [10 Photo-interrupter](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-10-schematic.png)
 * [11 Dual-Color Common-Cathode LED](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-11-schematic.png)
 * [12 Photoresistor](https://github.com/thomasnguyencom/learning-arduino/blob/learning/docs/Super%20Starter%20Kit/images/Lesson-12-schematic.png)

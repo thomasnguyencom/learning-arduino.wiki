@@ -1,4 +1,4 @@
-# Elegoo UNO Project Super Starter Kit
+# UNO Project Super Starter Kit
 
 | Lessons | - |
 | --- | --- |

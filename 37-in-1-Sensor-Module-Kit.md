@@ -1,5 +1,3 @@
-# 37-in-1 Sensor Module Kit 
-
 | Lessons | - |
 | --- | --- |
 | 00 Installing IDE | 14 Reed Switch and Mini Reed Switch |
